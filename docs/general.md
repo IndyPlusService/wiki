@@ -113,7 +113,7 @@
 
 ### Какие приложения можно использовать для подключения? {: #apps }
 
-??? Info "Android / Android TV"
+??? Info "Android"
     Если приложение недоступно в Google Play, скачайте официальный APK по ссылке рядом с ним.
 
     - incy
@@ -143,7 +143,7 @@
         - incy: [Кликните](https://apps.apple.com/us/app/incy/id6756943388)
         - Happ: [Кликните](https://apps.apple.com/us/app/happ-proxy-utility/id6504287215)
 
-??? Info "macOS / Apple TV"
+??? Info "macOS"
     ??? Danger "Регион аккаунта РФ"
 
         incy и Happ доступны в зарубежном App Store. При необходимости [смените регион по инструкции](connection.md#app-store-region).
@@ -151,6 +151,12 @@
     ??? Success "Регион аккаунта не РФ"
         - incy: [Кликните](https://apps.apple.com/us/app/incy/id6756943388)
         - Happ: [Кликните](https://apps.apple.com/us/app/happ-proxy-utility/id6504287215)
+
+??? Info "Телевизоры"
+    - **Android TV / Google TV:** incy из [Google Play](https://play.google.com/store/apps/details?id=llc.itdev.incy) или [официальный APK](https://github.com/INCY-DEV/incy-platforms/releases/download/latest/Incy.apk).
+    - **Apple TV:** [Happ – Proxy Utility for TV](https://apps.apple.com/ru/app/happ-proxy-utility-for-tv/id6748297274) или [incy](https://apps.apple.com/us/app/incy/id6756943388?platform=tv), если приложение доступно в вашем регионе App Store.
+
+    [Как передать подписку с телефона и подключиться](connection.md#tv).
 
 ??? Info "Windows"
     - incy: [Кликните](https://github.com/INCY-DEV/incy-platforms/releases/latest/download/incy-windows-setup.exe)
