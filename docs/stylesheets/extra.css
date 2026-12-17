@@ -1,90 +1,3 @@
-/* Увеличиваем размер логотипа (по умолчанию он около 24px) */
-.md-header__button.md-logo img,
-.md-header__button.md-logo svg {
-    width: 50px; /* Меняйте это значение, чтобы сделать больше/меньше */
-    height: 50px;
-}
-
-.md-header__button.md-logo {
-    margin-right: 0 !important; /* Уменьшай до 0, если нужно вплотную */
-}
-
-/* Обнуляем внешний отступ всего блока заголовка */
-.md-header__title {
-    margin-left: 0 !important;
-}
-
-.md-header__title .md-header__ellipsis {
-    padding-left: 0 !important;
-}
-
-/* Принудительная сетка 2x2 для карточек на широких экранах */
-@media screen and (min-width: 768px) {
-    /* Жестко заставляем сетку делиться ровно на 2 колонки */
-    body .md-typeset .grid.cards > ul {
-        display: grid !important;
-        grid-template-columns: 1fr 1fr !important;
-    }
-
-    /* (Опционально) Ограничиваем ширину блока, чтобы карточки были аккуратными квадратами, а не сосисками на широких мониторах */
-    body .md-typeset .grid.cards {
-        max-width: 850px !important;
-    }
-}
-
-/* Делаем главный заголовок насыщенным и убираем эффект прозрачности */
-.md-typeset h1 {
-    color: inherit !important; /* Заставляет текст наследовать чистый цвет без прозрачности */
-    font-weight: 700 !important; /* Делает заголовок плотным и жирным */
-}
-
-.md-header__title .md-header__topic .md-ellipsis {
-    font-family: "Montserrat", sans-serif !important; /* Сюда впишите нужный шрифт */
-    font-weight: 700 !important; /* Жирность (700 — bold, 800 — extra bold) */
-    font-size: 30px !important; /* Размер шрифта */
-    letter-spacing: -0.01em !important; /* Межбуквенный интервал для строгого стиля */
-}
-
-/* Закругление кнопок */
-.md-typeset .md-button {
-    border-radius: 50px !important;
-}
-
-/* Увеличиваем расстояние между кнопками */
-.md-typeset .md-button {
-    margin-right: 15px !important;  /* Отступ справа для ПК */
-    margin-bottom: 15px !important; /* Отступ снизу для мобильных устройств */
-}
-
-/* Убираем лишний отступ у самой последней кнопки в ряду */
-.md-typeset .md-button:last-child {
-    margin-right: 0 !important;
-}
-
-/* Центрируем копирайт в самом низу сайта */
-.md-footer-meta__inner {
-    justify-content: center !important; /* Центрирует контейнер подвала */
-}
-.md-copyright {
-    text-align: center !important;       /* Центрирует сам текст */
-}
-
-/* Центрируем копирайт в самом низу сайта */
-.md-footer-meta__inner {
-    display: flex !important;
-    justify-content: center !important;
-    width: 100% !important;
-}
-.md-copyright {
-    text-align: center !important;
-    margin: 0 auto !important;
-}
-
-/* Цвет ссылок при наведении мыши в футере при тёмной теме */
-[data-md-color-scheme="slate"] .md-copyright a:hover {
-    color: #7c4dff !important; /* Чуть более темный оранжевый при наведении */
-}
-
 :target {
     scroll-margin-top: 80px !important; /* Увеличь значение, если шапка шире */
 }
@@ -103,7 +16,7 @@
     margin: 0;
     padding: 0.42rem 0.55rem;
     line-height: 1.35;
-    background-color: var(--md-default-fg-color--lightest);
+    background-color: var(--surface);
     border: 1px solid var(--md-default-fg-color--lightest);
     border-left: 0.15rem solid var(--md-default-fg-color--lighter);
     border-radius: 0.35rem;
@@ -159,4 +72,103 @@
         background-color: transparent;
         box-shadow: 0 0 0 0 transparent;
     }
+}
+
+/* Палитра страницы подписки. Цвета системных предупреждений остаются у Material. */
+body[data-md-color-scheme="slate"][data-md-color-primary][data-md-color-accent] {
+    color-scheme: dark;
+    --md-default-bg-color: #17141e;
+    --md-default-fg-color: #f0ebf6;
+    --md-default-fg-color--light: #b7aabe;
+    --md-default-fg-color--lighter: color-mix(in srgb, #b7aabe 60%, transparent);
+    --md-default-fg-color--lightest: #44394f;
+    --md-primary-fg-color: #17141e;
+    --md-primary-bg-color: #f0ebf6;
+    --md-primary-bg-color--light: #b7aabe;
+    --md-typeset-color: #f0ebf6;
+    --md-typeset-a-color: #d0a7ff;
+    --md-accent-fg-color: #c599f2;
+    --md-accent-fg-color--transparent: #3d2c50;
+    --md-code-fg-color: #f0ebf6;
+    --md-code-bg-color: #24202d;
+    --md-footer-bg-color: #24202d;
+    --md-footer-bg-color--dark: #17141e;
+    --md-footer-fg-color: #f0ebf6;
+    --md-footer-fg-color--light: #b7aabe;
+    --md-footer-fg-color--lighter: #b7aabe;
+    --surface: #24202d;
+    --surface-hover: #2a2433;
+    --edge: #44394f;
+    --tint: #3d2c50;
+}
+.md-main {
+    background-image: radial-gradient(ellipse at 12% 0%, #261b33 0, transparent 48%);
+    background-repeat: no-repeat;
+    background-size: 100% 44rem;
+}
+body[data-md-color-scheme] .md-header, body[data-md-color-scheme] .md-tabs {background: var(--md-default-bg-color); box-shadow: none}
+.md-tabs, .md-header--shadow {border-bottom: 1px solid var(--edge)}
+.md-header__button.md-logo img, .md-header__button.md-logo svg {width: 2rem; height: 2rem}
+.md-header__title {margin-inline-start: .35rem; font-size: clamp(.86rem, 3.8vw, 1.16rem); font-weight: 700}
+.md-tabs__link {font-weight: 550; opacity: 1; color: var(--md-default-fg-color--light)}
+.md-tabs__item--active .md-tabs__link, .md-tabs__link:hover {color: var(--md-accent-fg-color)}
+.md-tabs__item--active {border-bottom: 2px solid var(--md-accent-fg-color)}
+.md-search__form {background: var(--surface); border-radius: .6rem; border: 1px solid var(--edge)}
+.md-search__form:hover {background: var(--surface-hover)}
+.md-typeset h1, .md-typeset h2 {font-weight: 700; color: var(--md-typeset-color); letter-spacing: -.025em}
+.md-typeset h3 {color: var(--md-typeset-a-color); font-weight: 650; line-height: 1.42}
+.md-typeset {line-height: 1.68}
+.md-typeset .grid.cards > ul {gap: .8rem; grid-template-columns: repeat(2, minmax(0, 1fr))}
+.md-typeset .grid.cards > ul > li {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--edge);
+    border-radius: .9rem;
+    padding: 1.1rem;
+    color: var(--md-default-fg-color--light);
+}
+.md-typeset .grid.cards > ul > li:hover {background: var(--surface-hover); border-color: var(--md-typeset-a-color)}
+.md-typeset .grid.cards li > p:first-child {color: var(--md-typeset-color); font-size: .92rem}
+.md-typeset .grid.cards li > p:first-child .twemoji {color: var(--md-typeset-a-color)}
+.md-typeset .grid.cards li > p:last-child {margin-top: auto; font-weight: 600}
+.md-typeset .grid.cards hr {margin: .25rem 0 0; border-color: var(--edge)}
+.md-typeset .md-button {
+    margin: .25rem .14rem;
+    padding: .6rem .85rem;
+    color: var(--md-typeset-color);
+    border: 1px solid var(--edge);
+    border-radius: .65rem;
+    background: var(--surface);
+    font-size: .75rem;
+}
+.md-typeset .md-button:first-of-type {color: white; background: #188653; border-color: transparent}
+.md-typeset .md-button:hover, .md-typeset .md-button:focus-visible {color: var(--md-default-bg-color); background: var(--md-typeset-a-color)}
+.md-typeset table:not([class]), .md-typeset details, .md-typeset .admonition {background: var(--surface); border-radius: .55rem}
+.md-typeset table:not([class]) th {background: var(--tint)}
+.md-typeset blockquote {color: var(--md-typeset-color); border-color: var(--md-typeset-a-color)}
+.md-footer-meta {border-top: 1px solid var(--edge)}
+.md-footer-meta__inner {justify-content: center; text-align: center}
+@media (max-width: 42rem) {
+    .md-typeset .grid.cards > ul {grid-template-columns: minmax(0,1fr)}
+    .md-typeset .md-button {width: 100%; margin-inline: 0}
+    .md-typeset h1 {font-size: 1.6em}
+}
+@media (prefers-reduced-motion: reduce) {
+    .md-typeset .canvas-section-highlight {animation: none; background-color: var(--tint)}
+}
+.md-typeset div:has(> .grid.cards) > h1 {margin-bottom: .6rem}
+.md-typeset div:has(> .grid.cards) > h3 {
+    max-width: 39rem;
+    margin: 0 auto 1.4rem;
+    color: var(--md-default-fg-color--light);
+    font-size: .88rem;
+    font-weight: 450;
+    line-height: 1.55;
+}
+.md-typeset .grid.cards > ul > li > p:first-child {margin: 0 0 .45rem}
+.md-typeset .grid.cards > ul > li > p:last-child {margin-bottom: 0}
+.md-typeset a:not(.md-button):hover {text-decoration: underline; text-underline-offset: .15em}
+@media (min-width: 76.25em) {
+    .md-nav--secondary > .md-nav__list[data-md-component="toc"] > .md-nav__item > .md-nav__link {font-size: .69rem}
 }

@@ -10,7 +10,7 @@ theme:
   logo: assets/branding/indy-logo-round.png
   favicon: assets/branding/indy-icon-round-32.png
   font:
-    text: Roboto
+    text: Montserrat
     code: Roboto Mono
   features:
     - navigation.tabs

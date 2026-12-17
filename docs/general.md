@@ -1,9 +1,3 @@
-<style>
-  .md-typeset h3 {
-      color: #60dd8b !important;
-  }
-</style>
-
 # Общие вопросы
 
 ### Что входит в тариф? {: #tariffs }

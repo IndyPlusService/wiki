@@ -1,9 +1,3 @@
-<style>
-  .md-typeset h3 {
-      color: #60dd8b !important;
-  }
-</style>
-
 # Решение проблем
 
 <span id="subscription-download-error"></span>
