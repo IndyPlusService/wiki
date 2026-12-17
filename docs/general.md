@@ -130,8 +130,8 @@
 
 ??? Info "iPhone / iPad"
     ??? Danger "Регион аккаунта РФ"
-        - STEALTHNET: [Кликните](https://apps.apple.com/ru/app/stealthnet/id6790923730)
-        - dropweb: [Кликните](https://apps.apple.com/ru/app/dropweb-vpn-%D0%B8-%D0%BF%D1%80%D0%BE%D0%BA%D1%81%D0%B8-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82/id6827629751)
+        - STEALTHNET для iPhone с iOS 17 и новее — [Кликните](https://apps.apple.com/ru/app/stealthnet/id6790923730)
+        - dropweb для iPhone с iOS 15 и новее — [Кликните](https://apps.apple.com/ru/app/dropweb-vpn-%D0%B8-%D0%BF%D1%80%D0%BE%D0%BA%D1%81%D0%B8-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82/id6827629751)
         - OneXray: [Кликните](https://apps.apple.com/ru/app/onexray/id6745748773)
 
             При добавлении ссылки для подключения в расширенных настройках включите **HWID** и сохраните подписку.
